@@ -1,5 +1,5 @@
 window.SURGICAL_DATABASE = {
-  "last_updated": "2026-12-06T08:38:53.907806",
+  "last_updated": "2026-12-07T09:36:10.683841",
   "surgeries": [
     {
       "date": "08/06/2026",
