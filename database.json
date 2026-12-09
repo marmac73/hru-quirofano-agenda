@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T11:44:07.951403",
+  "last_updated": "2026-12-09T12:27:58.493176",
   "surgeries": [
     {
       "date": "08/06/2026",
@@ -35642,6 +35642,30 @@
       "hash": "d2fbc317ed410d32ee960b6c2d793d6a880766217adce1e6aab450a4dc4709e4"
     },
     {
+      "date": "14/12/2026",
+      "day": "Lunes",
+      "time_slot": "10 a 12 hs",
+      "qx": "Q3",
+      "specialty": "SIN ESPECIFICAR",
+      "doctor": "Gomez Rotela",
+      "patient": "",
+      "phone": "",
+      "age": "",
+      "dni": "",
+      "ailment": "",
+      "surgery": "",
+      "anesthesia": "",
+      "boxes": "",
+      "insurance": "PARTICULAR",
+      "rx": "",
+      "status": "",
+      "is_empty_slot": true,
+      "source_sheet_id": "1_6m2wV2VE3TcNc0KGRE5W5sjpknSFmAmqCEIa03tqbE",
+      "source_sheet_name": "Lunes 14/12/26",
+      "source_folder_name": "14 AL 18 DE DICIEMBRE",
+      "hash": "81acb0c92ff1f4aef0e57b9a4154b076f6f553adbda07a09d55270e0248231c3"
+    },
+    {
       "date": "15/12/2026",
       "day": "Martes",
       "time_slot": "08 a 10 hs",
@@ -35664,6 +35688,30 @@
       "source_sheet_name": "Martes 15/12/26",
       "source_folder_name": "14 AL 18 DE DICIEMBRE",
       "hash": "eda3d08f82597f871ae0e01cb17212ac052d9f229ba821ea929f0f6a0db8700e"
+    },
+    {
+      "date": "15/12/2026",
+      "day": "Martes",
+      "time_slot": "08 a 10 hs",
+      "qx": "Q3",
+      "specialty": "Traumatología y Ortopedia",
+      "doctor": "Gomez",
+      "patient": "LEZCANO PATRICIA MABEL",
+      "phone": "",
+      "age": "43",
+      "dni": "30.152.368",
+      "ailment": "PIE IZ.",
+      "surgery": "NEURECTOMIA DE NEUROMA DE MORTON",
+      "anesthesia": "SI",
+      "boxes": "",
+      "insurance": "Ospedym",
+      "rx": "",
+      "status": "",
+      "is_empty_slot": false,
+      "source_sheet_id": "1IeYsgJg1RBPEI63-RxeLuN3X71-pL3c2Z325u-GD28I",
+      "source_sheet_name": "Martes 15/12/26",
+      "source_folder_name": "14 AL 18 DE DICIEMBRE",
+      "hash": "c548c959cee44c1f77f9ad3aabd301222dbcf60e4112323acede47830db48acd"
     },
     {
       "date": "15/12/2026",
