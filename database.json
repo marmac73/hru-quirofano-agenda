@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T16:11:36.223389",
+  "last_updated": "2026-12-12T15:27:56.834653",
   "surgeries": [
     {
       "date": "08/06/2026",
@@ -36312,6 +36312,30 @@
       "source_sheet_name": "Viernes 18/12/26",
       "source_folder_name": "14 AL 18 DE DICIEMBRE",
       "hash": "306e1030828d961a870e013e258d44710536ec3d9779544ebae7d10309eb3050"
+    },
+    {
+      "date": "18/12/2026",
+      "day": "Viernes",
+      "time_slot": "08 a 10 hs",
+      "qx": "",
+      "specialty": "Cirugía Vascular",
+      "doctor": "Saure",
+      "patient": "VALDEZ",
+      "phone": "",
+      "age": "",
+      "dni": "",
+      "ailment": "IRC",
+      "surgery": "CREACION FAV + CATETER HD",
+      "anesthesia": "SI",
+      "boxes": "AMBULATORIO",
+      "insurance": "PAMI",
+      "rx": "NO",
+      "status": "",
+      "is_empty_slot": false,
+      "source_sheet_id": "1C6rcKMioqTDDtC2ftZKzfi4HHILnoH5mo_n2xtQQU5E",
+      "source_sheet_name": "Viernes 18/12/26",
+      "source_folder_name": "14 AL 18 DE DICIEMBRE",
+      "hash": "4242b203daf9c7eca0241002752018f5aa5d33eba291c17c88fba3d102875801"
     },
     {
       "date": "18/12/2026",
