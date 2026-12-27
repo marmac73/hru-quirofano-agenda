@@ -1,5 +1,5 @@
 window.SURGICAL_DATABASE = {
-  "last_updated": "2026-12-26T07:03:29.649601",
+  "last_updated": "2026-12-27T06:56:18.678975",
   "surgeries": [
     {
       "date": "08/06/2026",
@@ -37881,7 +37881,7 @@ window.SURGICAL_DATABASE = {
       "specialty": "Oyt",
       "doctor": "Gomez",
       "patient": "alcocer cayo carlos",
-      "phone": "",
+      "phone": "412002",
       "age": "55",
       "dni": "18.818.403",
       "ailment": "fx muñeca",
@@ -37890,7 +37890,7 @@ window.SURGICAL_DATABASE = {
       "boxes": "",
       "insurance": "SUMAR (Salud Pública)",
       "rx": "",
-      "status": "",
+      "status": "COMPLETA",
       "is_empty_slot": false,
       "source_sheet_id": "1hxU-X5k8Xr3c0lPO3GkurNtpEzJfYjD8nmgkCeMIjnw",
       "source_sheet_name": "Martes 05/01/27",
